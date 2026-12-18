@@ -1,0 +1,12 @@
+{
+  "target": "Example sub-Neptune (fictional)",
+  "observations": [
+    { "gas": "DMS", "snr": 4.2, "repeats": 2 },
+    { "gas": "CH4", "snr": 6.0, "repeats": 3 },
+    { "gas": "CO2", "snr": 7.0, "repeats": 3 },
+    { "gas": "H2O", "snr": 3.5, "repeats": 2 }
+  ],
+  "context": { "liquid_water_evidence": true, "habitable_zone": true,
+               "rocky_planet": false, "abiotic_ruled_out": 0.4 },
+  "false_positives": { "photochemistry_mimic": 0.4, "stellar_contamination": 0.3 }
+}
